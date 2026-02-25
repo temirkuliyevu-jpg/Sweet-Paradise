@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block body %}
+<section class="py-24 text-center bg-green-50">
+    <div class="max-w-7xl mx-auto px-4">
+        <span class="bg-white text-green-600 px-4 py-1.5 rounded-full text-xs font-800 uppercase tracking-widest border border-green-100 shadow-sm">Yangi va Tabiiy</span>
+        <h1 class="text-6xl font-800 text-stone-900 mt-8 mb-8">Tabiat in'om etgan <br><span class="text-green-600 italic">shirinliklar!</span></h1>
+        <p class="text-stone-600 mb-10 max-w-xl mx-auto text-lg leading-relaxed">Biz faqat eng sara pista, mevalar va tabiiy mahsulotlardan shirinliklar tayyorlaymiz. Har bir luqma – sog'liq uchun foyda.</p>
+        <button class="bg-green-600 text-white px-10 py-4 rounded-2xl font-bold shadow-xl shadow-green-200 hover:bg-green-700 transition-all transform hover:-translate-y-1">Katalogga o'tish</button>
+    </div>
+</section>
+
+<div class="max-w-7xl mx-auto px-4 py-24 grid grid-cols-1 md:grid-cols-3 gap-12">
+    <div class="group bg-white p-8 rounded-[2.5rem] border border-green-50 shadow-sm hover:shadow-2xl hover:shadow-green-100 transition-all">
+        <div class="h-60 bg-green-100 rounded-3xl mb-6 flex items-center justify-center text-7xl group-hover:scale-105 transition duration-500">🍵</div>
+        <h3 class="text-2xl font-bold text-stone-900">Pistali Desert</h3>
+        <p class="text-stone-500 mt-3 mb-6">Haqiqiy Eron pistasi qo'shilgan, yengil krem va mayin biskvit.</p>
+        <div class="flex justify-between items-center">
+            <span class="text-green-600 font-800 text-xl">45,000 so'm</span>
+            <button class="bg-stone-900 text-white p-3 rounded-xl hover:bg-green-600 transition">Savatga</button>
+        </div>
+    </div>
+
+    <div class="group bg-white p-8 rounded-[2.5rem] border border-green-50 shadow-sm hover:shadow-2xl hover:shadow-green-100 transition-all">
+        <div class="h-60 bg-lime-100 rounded-3xl mb-6 flex items-center justify-center text-7xl group-hover:scale-105 transition duration-500">🍋</div>
+        <h3 class="text-2xl font-bold text-stone-900">Limonli Tart</h3>
+        <p class="text-stone-500 mt-3 mb-6">Barra limon sharbati va tabiiy asal bilan tayyorlangan nordon-shirin lazzat.</p>
+        <div class="flex justify-between items-center">
+            <span class="text-green-600 font-800 text-xl">32,000 so'm</span>
+            <button class="bg-stone-900 text-white p-3 rounded-xl hover:bg-green-600 transition">Savatga</button>
+        </div>
+    </div>
+
+    <div class="group bg-white p-8 rounded-[2.5rem] border border-green-50 shadow-sm hover:shadow-2xl hover:shadow-green-100 transition-all">
+        <div class="h-60 bg-emerald-100 rounded-3xl mb-6 flex items-center justify-center text-7xl group-hover:scale-105 transition duration-500">🧁</div>
+        <h3 class="text-2xl font-bold text-stone-900">Ekologik Keks</h3>
+        <p class="text-stone-500 mt-3 mb-6">Shakarsiz, qora shokolad va yong'oqlar bilan boyitilgan fitnes-desert.</p>
+        <div class="flex justify-between items-center">
+            <span class="text-green-600 font-800 text-xl">18,000 so'm</span>
+            <button class="bg-stone-900 text-white p-3 rounded-xl hover:bg-green-600 transition">Savatga</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

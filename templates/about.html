@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block body %}
+<section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center mb-20">
+            <h1 class="text-5xl font-800 text-stone-900 mb-6">Bizning "Yashil" Falsafamiz</h1>
+            <p class="text-xl text-stone-500 max-w-2xl mx-auto">Biz shirinliklar nafaqat mazali, balki inson salomatligi uchun foydali bo'lishi kerakligiga ishonamiz.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-green-200 rounded-[3rem] -z-10 translate-x-4 translate-y-4"></div>
+                <div class="bg-green-50 h-[500px] rounded-[3rem] flex items-center justify-center text-9xl shadow-inner border-4 border-white overflow-hidden">
+                    🧑‍🍳
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <h2 class="text-4xl font-bold text-stone-900 leading-tight">Tabiatdan ilhomlanib, mehr bilan tayyorlaymiz.</h2>
+                <p class="text-stone-600 text-lg leading-relaxed">
+                    Sweet Paradise 2026-yilda kichik bir oilaviy qandolatxonadan boshlandi. Bizning maqsadimiz – an'anaviy retseptlarni zamonaviy "Healthy" (sog'lom) trendlar bilan birlashtirish.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-8 pt-4">
+                    <div class="p-6 bg-green-50 rounded-2xl border border-green-100">
+                        <h4 class="font-800 text-green-700 text-xl mb-1">100%</h4>
+                        <p class="text-stone-500 text-sm font-semibold uppercase">Tabiiy tarkib</p>
+                    </div>
+                    <div class="p-6 bg-green-50 rounded-2xl border border-green-100">
+                        <h4 class="font-800 text-green-700 text-xl mb-1">0%</h4>
+                        <p class="text-stone-500 text-sm font-semibold uppercase">Sun'iy bo'yoqlar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
